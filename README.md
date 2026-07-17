@@ -1,9 +1,10 @@
 Convert VTT subtitle files to clean text, stripping markup, deduplicating overlapping cues, and optionally prepending timestamps and preserving paragraph breaks.
 
-Usage:
 ```bash
+# download VTT file
 $ yt-dlp --write-sub --write-auto-sub --skip-download --sub-lang en https://www.youtube.com/watch\?v\=RdAKXJlMIZM
 
+# use ./transcript.py script to convert it. 
 $ cat *.vtt | python3 ./transcript.py | head -n 5
 you guys want to hear something
 completely insane yes okay you're gonna
